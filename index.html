@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eaf5ff">
+    <meta name="description" content="A little birthday surprise made with lots of love.">
+    <title>A Birthday Surprise For You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="birthday-site">
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
+    <div class="ambient-decor" aria-hidden="true">
+        <span class="ambient-heart heart-one">♡</span>
+        <span class="ambient-heart heart-two">♥</span>
+        <span class="ambient-heart heart-three">♡</span>
+        <span class="ambient-heart heart-four">♥</span>
+        <span class="ambient-sparkle sparkle-one">✦</span>
+        <span class="ambient-sparkle sparkle-two">✧</span>
+        <span class="ambient-sparkle sparkle-three">✦</span>
+    </div>
+
+    <header class="surprise-header">
+        <a class="brand-mark" href="#" aria-label="Birthday surprise home">
+            <span class="brand-heart">♡</span>
+            <span>just for you</span>
+        </a>
+        <div class="header-actions">
+            <div class="progress-label" aria-live="polite">
+                <span class="progress-dots" aria-hidden="true">
+                    <i class="is-current"></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </span>
+                <span id="scene-count">A little surprise</span>
+            </div>
+            <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Turn birthday music on">
+                <span class="music-icon" aria-hidden="true">♫</span>
+                <span id="music-label">Music off</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="surprise-main">
+        <section class="scene is-active" id="welcome" aria-labelledby="welcome-title">
+            <div class="scene-card welcome-card">
+                <div class="eyebrow"><span>✦</span> your special day <span>✦</span></div>
+                <h1 id="welcome-title">Happy Birthday,<br><em>My Favourite Person!</em> <span class="title-emoji">🎂❤️</span></h1>
+                <p class="scene-copy">Today is all about celebrating the wonderful, one-of-a-kind you.</p>
+                <div class="birthday-art" aria-label="A little birthday cake with a candle" role="img">
+                    <span class="art-star art-star-left">✦</span>
+                    <span class="art-star art-star-right">✧</span>
+                    <span class="art-heart">♡</span>
+                    <div class="cake-candle"><i></i></div>
+                    <div class="cake-top"></div>
+                    <div class="cake-layer cake-layer-top"></div>
+                    <div class="cake-layer cake-layer-bottom"></div>
+                    <div class="cake-plate"></div>
+                    <span class="cake-cherry">♥</span>
+                </div>
+                <p class="question">Are you excited for your surprise?</p>
+                <div class="button-row">
+                    <button class="button button-primary" type="button" data-go="balloons">Yes, show me! <span>♡</span></button>
+                    <button class="button button-soft" id="no-button" type="button">Not yet...</button>
+                </div>
+                <p class="tiny-note" id="welcome-note" aria-live="polite">There's a little magic waiting just for you.</p>
+            </div>
+        </section>
+
+        <section class="scene" id="balloons" aria-labelledby="balloons-title" hidden>
+            <div class="scene-card">
+                <div class="eyebrow"><span>✦</span> a tiny birthday game <span>✦</span></div>
+                <h2 id="balloons-title">Pop All 4 Balloons <span>🎈</span></h2>
+                <p class="scene-copy">Make a wish with every pop. Tap each balloon to let the birthday magic out!</p>
+                <div class="balloon-field" id="balloon-field" aria-label="Four balloons to pop">
+                    <button class="balloon balloon-blue" type="button" aria-label="Pop blue balloon"><span></span></button>
+                    <button class="balloon balloon-sky" type="button" aria-label="Pop sky-blue balloon"><span></span></button>
+                    <button class="balloon balloon-lilac" type="button" aria-label="Pop lavender balloon"><span></span></button>
+                    <button class="balloon balloon-rose" type="button" aria-label="Pop pink balloon"><span></span></button>
+                </div>
+                <p class="game-status" id="balloon-status" aria-live="polite">4 balloons left — you can do it!</p>
+                <button class="button button-primary continue-button" id="balloon-continue" type="button" data-go="candle" hidden>Continue <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="scene" id="candle" aria-labelledby="candle-title" hidden>
+            <div class="scene-card">
+                <div class="eyebrow"><span>✦</span> make it a good one <span>✦</span></div>
+                <h2 id="candle-title">Make a Wish! <span>🥺❤️</span></h2>
+                <p class="scene-copy">Close your eyes for a moment and wish for something wonderful.</p>
+                <div class="wish-cake" aria-label="Birthday cake with a glowing candle" role="img">
+                    <div class="wish-flame" id="wish-flame"></div>
+                    <div class="wish-wick"></div>
+                    <div class="wish-candle"></div>
+                    <div class="wish-icing"></div>
+                    <div class="wish-cake-layer"></div>
+                    <div class="wish-cake-base"></div>
+                    <div class="wish-plate"></div>
+                    <span class="cake-decoration decoration-one">♥</span>
+                    <span class="cake-decoration decoration-two">♥</span>
+                    <span class="cake-decoration decoration-three">♥</span>
+                    <span class="cake-decoration decoration-four">♥</span>
+                </div>
+                <p class="wish-message" id="wish-message" aria-live="polite">Your wish is safe with me. ✨</p>
+                <button class="button button-primary" id="blow-button" type="button">Blow the candle <span>✦</span></button>
+                <button class="button button-primary continue-button" id="candle-continue" type="button" data-go="roses" hidden>Continue <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="scene" id="roses" aria-labelledby="roses-title" hidden>
+            <div class="scene-card">
+                <div class="eyebrow"><span>✦</span> picked just for you <span>✦</span></div>
+                <h2 id="roses-title">A bouquet for my <em>favourite</em> <span>🌹</span></h2>
+                <p class="scene-copy">A little reminder of all the lovely things you bring into my world.</p>
+                <div class="bouquet-scene">
+                    <div class="message-bubble bubble-one">You are my sunshine.</div>
+                    <div class="message-bubble bubble-two">You make my heart happy.</div>
+                    <div class="message-bubble bubble-three">Forever yours.</div>
+                    <div class="message-bubble bubble-four">You are my favourite person.</div>
+                    <div class="bouquet" role="img" aria-label="A bouquet of red roses tied with a blue ribbon">
+                        <div class="rose rose-a"><i></i></div>
+                        <div class="rose rose-b"><i></i></div>
+                        <div class="rose rose-c"><i></i></div>
+                        <div class="rose rose-d"><i></i></div>
+                        <div class="rose rose-e"><i></i></div>
+                        <div class="bouquet-leaf leaf-a"></div>
+                        <div class="bouquet-leaf leaf-b"></div>
+                        <div class="bouquet-leaf leaf-c"></div>
+                        <div class="bouquet-stems"></div>
+                        <div class="bouquet-wrap"></div>
+                        <div class="bouquet-ribbon"></div>
+                    </div>
+                </div>
+                <button class="button button-primary" type="button" data-go="memories">Continue <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="scene" id="memories" aria-labelledby="memories-title" hidden>
+            <div class="scene-card memories-card">
+                <div class="eyebrow"><span>✦</span> a wish for my favourite person <span>✦</span></div>
+                <h2 id="memories-title">Happy Birthday to my favourite person <span>❤️🎂</span></h2>
+                <p class="scene-copy">Add one favourite picture to keep this little moment extra special.</p>
+                <label class="button button-soft photo-picker-label" for="photo-picker">＋ Add one picture</label>
+                <input id="photo-picker" class="visually-hidden" type="file" accept="image/*">
+                <p class="photo-hint" id="photo-hint" aria-live="polite">Choose one photo from your device. It stays right here in your browser.</p>
+                <div class="memory-gallery" id="memory-gallery">
+                    <div class="memory-frame frame-blue">
+                        <div class="memory-placeholder"><span>♡</span><small>your favourite memory</small></div>
+                    </div>
+                </div>
+                <p class="gallery-caption">Celebrating You! <span>🎉</span></p>
+                <button class="button button-primary" type="button" data-go="letter">Continue <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="scene" id="letter" aria-labelledby="letter-title" hidden>
+            <div class="scene-card letter-scene">
+                <div class="eyebrow"><span>✦</span> from me, to you <span>✦</span></div>
+                <h2 id="letter-title">A Message From My Heart <span>💌</span></h2>
+                <div class="letter-card">
+                    <div class="letter-topline"><span>For my favourite person</span><span>♡</span></div>
+                    <p class="letter-greeting">My dearest,</p>
+                    <p class="letter-copy" id="letter-copy" aria-live="polite"></p>
+                    <p class="letter-signoff" id="letter-signoff" hidden>All my love, always <span>♡</span></p>
+                </div>
+                <div class="letter-actions">
+                    <button class="heart-button" id="heart-button" type="button" aria-label="Send a little love" aria-pressed="false">♡</button>
+                    <span class="heart-response" id="heart-response" aria-live="polite">Tap the heart to send a little love back.</span>
+                </div>
+                <button class="button button-primary" type="button" data-go="final">One last surprise <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="scene" id="final" aria-labelledby="final-title" hidden>
+            <div class="scene-card final-card">
+                <div class="eyebrow"><span>✦</span> your day, your magic <span>✦</span></div>
+                <div class="final-art" aria-hidden="true">
+                    <span class="final-star final-star-a">✦</span>
+                    <span class="final-star final-star-b">✧</span>
+                    <span class="final-star final-star-c">✦</span>
+                    <div class="final-cake">
+                        <span class="final-candle"><i></i></span>
+                        <span class="final-cake-top"></span>
+                        <span class="final-cake-layer"></span>
+                        <span class="final-cake-bottom"></span>
+                    </div>
+                    <span class="final-bear">ʕ •ᴥ• ʔ</span>
+                </div>
+                <h2 id="final-title">Lots of Love For You! <span>❤️</span><br><em>Once Again, Happy Birthday!</em></h2>
+                <p class="scene-copy">I hope your year is filled with soft mornings, loud laughter, and all the love you deserve.</p>
+                <button class="button button-primary" id="replay-button" type="button"><span>↻</span> Replay the surprise</button>
+                <p class="tiny-note">Made with all my heart, just for you.</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
